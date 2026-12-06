@@ -1,6 +1,6 @@
-# Senior Full Stack AI Engineer
+# Senior Software & AI Engineer
 
-**8+ years** building production web, backend, and cloud systems · **3+ years** shipping Generative AI, LLM, and RAG solutions
+**9+ years** building production web, backend, and cloud systems · **3+ years** shipping Generative AI, LLM, and RAG solutions
 
 ---
 
